@@ -1,0 +1,17 @@
+fastapi
+uvicorn[standard]
+python-multipart
+aiofiles
+pillow
+numpy
+opencv-python
+torch>=1.13.0
+torchvision
+transformers
+timm
+accelerate
+aiohttp
+boto3
+onnxruntime-gpu
+# mmcv-full and mmsegmentation are NOT included here because they require special wheels.
+# If you want the mmseg backend, follow the README's mmseg installation notes.
